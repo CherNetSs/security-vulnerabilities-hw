@@ -1,0 +1,10 @@
+# Nmap 7.99 scan initiated Wed Dec 16 04:55:09 2026 as: /usr/lib/nmap/nmap -n -Pn -sS -p 22,65000 --reason --max-retries 2 --host-timeout 15s -oN syn-scan.txt 192.168.250.20
+Nmap scan report for 192.168.250.20
+Host is up, received arp-response (0.00036s latency).
+
+PORT      STATE  SERVICE REASON
+22/tcp    open   ssh     syn-ack ttl 64
+65000/tcp closed unknown reset ttl 64
+MAC Address: 00:0C:29:6D:21:A1 (VMware)
+
+# Nmap done at Wed Dec 16 04:55:09 2026 -- 1 IP address (1 host up) scanned in 0.16 seconds
